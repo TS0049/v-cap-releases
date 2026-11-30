@@ -3,6 +3,15 @@
     <channel>
         <title>V-Cap</title>
         <item>
+            <title>1.27.0</title>
+            <pubDate>Mon, 30 Nov 2026 22:59:23 +0800</pubDate>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>1.27.0</sparkle:version>
+            <sparkle:shortVersionString>1.27.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/TS0049/v-cap-releases/releases/download/v1.27.0/V-RKU-v1.27.0.zip" length="15775441" type="application/octet-stream" sparkle:edSignature="yJo8idp6FFLuYxh4emRUq/H/dKrYo15Yoa1GAyTxtSmSGQ06pmMDGzZsshC37lCYj/CkllvpRo55sjimAkbYAg=="/>
+        </item>
+        <item>
             <title>1.26.1</title>
             <pubDate>Mon, 30 Nov 2026 18:54:43 +0800</pubDate>
             <sparkle:version>1.26.1</sparkle:version>
